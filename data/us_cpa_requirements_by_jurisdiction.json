@@ -8,6 +8,7 @@
   "records": [
     {
       "jurisdiction": "Alabama",
+      "abbreviation": "AL",
       "slug": "alabama",
       "region": "South",
       "board_name": "Alabama State Board of Public Accountancy",
@@ -26,6 +27,7 @@
     },
     {
       "jurisdiction": "Alaska",
+      "abbreviation": "AK",
       "slug": "alaska",
       "region": "West",
       "board_name": "Alaska State Board of Public Accountancy",
@@ -44,6 +46,7 @@
     },
     {
       "jurisdiction": "Arizona",
+      "abbreviation": "AZ",
       "slug": "arizona",
       "region": "West",
       "board_name": "Arizona State Board of Accountancy",
@@ -62,6 +65,7 @@
     },
     {
       "jurisdiction": "Arkansas",
+      "abbreviation": "AR",
       "slug": "arkansas",
       "region": "South",
       "board_name": "Arkansas State Board of Public Accountancy",
@@ -80,6 +84,7 @@
     },
     {
       "jurisdiction": "California",
+      "abbreviation": "CA",
       "slug": "california",
       "region": "West",
       "board_name": "California Board of Accountancy",
@@ -98,6 +103,7 @@
     },
     {
       "jurisdiction": "Colorado",
+      "abbreviation": "CO",
       "slug": "colorado",
       "region": "West",
       "board_name": "Colorado State Board of Accountancy",
@@ -116,6 +122,7 @@
     },
     {
       "jurisdiction": "Connecticut",
+      "abbreviation": "CT",
       "slug": "connecticut",
       "region": "Northeast",
       "board_name": "Connecticut State Board of Accountancy",
@@ -134,6 +141,7 @@
     },
     {
       "jurisdiction": "Delaware",
+      "abbreviation": "DE",
       "slug": "delaware",
       "region": "Northeast",
       "board_name": "Delaware State Board of Accountancy",
@@ -152,6 +160,7 @@
     },
     {
       "jurisdiction": "District of Columbia",
+      "abbreviation": "DC",
       "slug": "district-of-columbia",
       "region": "Northeast",
       "board_name": "DC Board of Accountancy",
@@ -170,6 +179,7 @@
     },
     {
       "jurisdiction": "Florida",
+      "abbreviation": "FL",
       "slug": "florida",
       "region": "South",
       "board_name": "Florida Board of Accountancy",
@@ -188,6 +198,7 @@
     },
     {
       "jurisdiction": "Georgia",
+      "abbreviation": "GA",
       "slug": "georgia",
       "region": "South",
       "board_name": "Georgia State Board of Accountancy",
@@ -206,6 +217,7 @@
     },
     {
       "jurisdiction": "Guam",
+      "abbreviation": "GU",
       "slug": "guam",
       "region": "U.S. Territory",
       "board_name": "Guam Board of Accountancy",
@@ -224,6 +236,7 @@
     },
     {
       "jurisdiction": "Hawaii",
+      "abbreviation": "HI",
       "slug": "hawaii",
       "region": "West",
       "board_name": "Hawaii Board of Public Accountancy",
@@ -242,6 +255,7 @@
     },
     {
       "jurisdiction": "Idaho",
+      "abbreviation": "ID",
       "slug": "idaho",
       "region": "West",
       "board_name": "Idaho State Board of Accountancy",
@@ -260,6 +274,7 @@
     },
     {
       "jurisdiction": "Illinois",
+      "abbreviation": "IL",
       "slug": "illinois",
       "region": "Midwest",
       "board_name": "Illinois Board of Examiners / IDFPR",
@@ -278,6 +293,7 @@
     },
     {
       "jurisdiction": "Indiana",
+      "abbreviation": "IN",
       "slug": "indiana",
       "region": "Midwest",
       "board_name": "Indiana Board of Accountancy",
@@ -296,6 +312,7 @@
     },
     {
       "jurisdiction": "Iowa",
+      "abbreviation": "IA",
       "slug": "iowa",
       "region": "Midwest",
       "board_name": "Iowa Accountancy Examining Board",
@@ -314,6 +331,7 @@
     },
     {
       "jurisdiction": "Kansas",
+      "abbreviation": "KS",
       "slug": "kansas",
       "region": "Midwest",
       "board_name": "Kansas Board of Accountancy",
@@ -332,6 +350,7 @@
     },
     {
       "jurisdiction": "Kentucky",
+      "abbreviation": "KY",
       "slug": "kentucky",
       "region": "South",
       "board_name": "Kentucky State Board of Accountancy",
@@ -350,6 +369,7 @@
     },
     {
       "jurisdiction": "Louisiana",
+      "abbreviation": "LA",
       "slug": "louisiana",
       "region": "South",
       "board_name": "State Board of CPAs of Louisiana",
@@ -368,6 +388,7 @@
     },
     {
       "jurisdiction": "Maine",
+      "abbreviation": "ME",
       "slug": "maine",
       "region": "Northeast",
       "board_name": "Maine Board of Accountancy",
@@ -386,6 +407,7 @@
     },
     {
       "jurisdiction": "Maryland",
+      "abbreviation": "MD",
       "slug": "maryland",
       "region": "Northeast",
       "board_name": "Maryland Board of Public Accountancy",
@@ -404,6 +426,7 @@
     },
     {
       "jurisdiction": "Massachusetts",
+      "abbreviation": "MA",
       "slug": "massachusetts",
       "region": "Northeast",
       "board_name": "Massachusetts Board of Public Accountancy",
@@ -422,6 +445,7 @@
     },
     {
       "jurisdiction": "Michigan",
+      "abbreviation": "MI",
       "slug": "michigan",
       "region": "Midwest",
       "board_name": "Michigan State Board of Accountancy",
@@ -440,6 +464,7 @@
     },
     {
       "jurisdiction": "Minnesota",
+      "abbreviation": "MN",
       "slug": "minnesota",
       "region": "Midwest",
       "board_name": "Minnesota Board of Accountancy",
@@ -458,6 +483,7 @@
     },
     {
       "jurisdiction": "Mississippi",
+      "abbreviation": "MS",
       "slug": "mississippi",
       "region": "South",
       "board_name": "Mississippi State Board of Public Accountancy",
@@ -476,6 +502,7 @@
     },
     {
       "jurisdiction": "Missouri",
+      "abbreviation": "MO",
       "slug": "missouri",
       "region": "Midwest",
       "board_name": "Missouri State Board of Accountancy",
@@ -494,6 +521,7 @@
     },
     {
       "jurisdiction": "Montana",
+      "abbreviation": "MT",
       "slug": "montana",
       "region": "West",
       "board_name": "Montana Board of Public Accountants",
@@ -512,6 +540,7 @@
     },
     {
       "jurisdiction": "Nebraska",
+      "abbreviation": "NE",
       "slug": "nebraska",
       "region": "Midwest",
       "board_name": "Nebraska Board of Public Accountancy",
@@ -530,6 +559,7 @@
     },
     {
       "jurisdiction": "Nevada",
+      "abbreviation": "NV",
       "slug": "nevada",
       "region": "West",
       "board_name": "Nevada State Board of Accountancy",
@@ -548,6 +578,7 @@
     },
     {
       "jurisdiction": "New Hampshire",
+      "abbreviation": "NH",
       "slug": "new-hampshire",
       "region": "Northeast",
       "board_name": "New Hampshire Board of Accountancy",
@@ -566,6 +597,7 @@
     },
     {
       "jurisdiction": "New Jersey",
+      "abbreviation": "NJ",
       "slug": "new-jersey",
       "region": "Northeast",
       "board_name": "New Jersey State Board of Accountancy",
@@ -584,6 +616,7 @@
     },
     {
       "jurisdiction": "New Mexico",
+      "abbreviation": "NM",
       "slug": "new-mexico",
       "region": "West",
       "board_name": "New Mexico Public Accountancy Board",
@@ -602,6 +635,7 @@
     },
     {
       "jurisdiction": "New York",
+      "abbreviation": "NY",
       "slug": "new-york",
       "region": "Northeast",
       "board_name": "New York State Board for Public Accountancy",
@@ -620,6 +654,7 @@
     },
     {
       "jurisdiction": "North Carolina",
+      "abbreviation": "NC",
       "slug": "north-carolina",
       "region": "South",
       "board_name": "North Carolina State Board of CPA Examiners",
@@ -638,6 +673,7 @@
     },
     {
       "jurisdiction": "North Dakota",
+      "abbreviation": "ND",
       "slug": "north-dakota",
       "region": "Midwest",
       "board_name": "North Dakota Board of Accountancy",
@@ -656,6 +692,7 @@
     },
     {
       "jurisdiction": "Northern Mariana Islands",
+      "abbreviation": "MP",
       "slug": "northern-mariana-islands",
       "region": "U.S. Territory",
       "board_name": "CNMI Board of Professional Licensing",
@@ -674,6 +711,7 @@
     },
     {
       "jurisdiction": "Ohio",
+      "abbreviation": "OH",
       "slug": "ohio",
       "region": "Midwest",
       "board_name": "Accountancy Board of Ohio",
@@ -692,6 +730,7 @@
     },
     {
       "jurisdiction": "Oklahoma",
+      "abbreviation": "OK",
       "slug": "oklahoma",
       "region": "South",
       "board_name": "Oklahoma Accountancy Board",
@@ -710,6 +749,7 @@
     },
     {
       "jurisdiction": "Oregon",
+      "abbreviation": "OR",
       "slug": "oregon",
       "region": "West",
       "board_name": "Oregon Board of Accountancy",
@@ -728,6 +768,7 @@
     },
     {
       "jurisdiction": "Pennsylvania",
+      "abbreviation": "PA",
       "slug": "pennsylvania",
       "region": "Northeast",
       "board_name": "Pennsylvania State Board of Accountancy",
@@ -746,6 +787,7 @@
     },
     {
       "jurisdiction": "Puerto Rico",
+      "abbreviation": "PR",
       "slug": "puerto-rico",
       "region": "U.S. Territory",
       "board_name": "Puerto Rico Board of Accountancy",
@@ -764,6 +806,7 @@
     },
     {
       "jurisdiction": "Rhode Island",
+      "abbreviation": "RI",
       "slug": "rhode-island",
       "region": "Northeast",
       "board_name": "Rhode Island Board of Accountancy",
@@ -782,6 +825,7 @@
     },
     {
       "jurisdiction": "South Carolina",
+      "abbreviation": "SC",
       "slug": "south-carolina",
       "region": "South",
       "board_name": "South Carolina Board of Accountancy",
@@ -800,6 +844,7 @@
     },
     {
       "jurisdiction": "South Dakota",
+      "abbreviation": "SD",
       "slug": "south-dakota",
       "region": "Midwest",
       "board_name": "South Dakota Board of Accountancy",
@@ -818,6 +863,7 @@
     },
     {
       "jurisdiction": "Tennessee",
+      "abbreviation": "TN",
       "slug": "tennessee",
       "region": "South",
       "board_name": "Tennessee State Board of Accountancy",
@@ -836,6 +882,7 @@
     },
     {
       "jurisdiction": "Texas",
+      "abbreviation": "TX",
       "slug": "texas",
       "region": "South",
       "board_name": "Texas State Board of Public Accountancy",
@@ -854,6 +901,7 @@
     },
     {
       "jurisdiction": "Utah",
+      "abbreviation": "UT",
       "slug": "utah",
       "region": "West",
       "board_name": "Utah Board of Accountancy",
@@ -872,6 +920,7 @@
     },
     {
       "jurisdiction": "Vermont",
+      "abbreviation": "VT",
       "slug": "vermont",
       "region": "Northeast",
       "board_name": "Vermont Board of Public Accountancy",
@@ -890,6 +939,7 @@
     },
     {
       "jurisdiction": "Virginia",
+      "abbreviation": "VA",
       "slug": "virginia",
       "region": "South",
       "board_name": "Virginia Board of Accountancy",
@@ -908,6 +958,7 @@
     },
     {
       "jurisdiction": "Virgin Islands",
+      "abbreviation": "VI",
       "slug": "virgin-islands",
       "region": "U.S. Territory",
       "board_name": "U.S. Virgin Islands Board of Public Accountancy",
@@ -926,6 +977,7 @@
     },
     {
       "jurisdiction": "Washington",
+      "abbreviation": "WA",
       "slug": "washington",
       "region": "West",
       "board_name": "Washington State Board of Accountancy",
@@ -944,6 +996,7 @@
     },
     {
       "jurisdiction": "West Virginia",
+      "abbreviation": "WV",
       "slug": "west-virginia",
       "region": "South",
       "board_name": "West Virginia Board of Accountancy",
@@ -962,6 +1015,7 @@
     },
     {
       "jurisdiction": "Wisconsin",
+      "abbreviation": "WI",
       "slug": "wisconsin",
       "region": "Midwest",
       "board_name": "Wisconsin Accounting Examining Board",
@@ -980,6 +1034,7 @@
     },
     {
       "jurisdiction": "Wyoming",
+      "abbreviation": "WY",
       "slug": "wyoming",
       "region": "West",
       "board_name": "Wyoming Board of Certified Public Accountants",
