@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset in an article, LibGuide, report, or research paper, please cite it as below."
 title: "U.S. Professional Licensure & Exam Requirements Open Dataset"
 version: "2026.12"
+doi: 10.5281/zenodo.24847985
 date-released: "2026-12-04"
 license: "CC-BY-4.0"
 url: "https://voraprep.com/licensure-directory"

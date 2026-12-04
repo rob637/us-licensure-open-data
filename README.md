@@ -1,5 +1,7 @@
 # U.S. Professional Licensure & Exam Requirements Open Dataset (2026-2027)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847985.svg)](https://doi.org/10.5281/zenodo.24847985)
+
 Open-access, structured CSV and JSON datasets covering **30 major U.S. professional licensure and certification exams** and **state-by-state CPA licensure, 120/150-hour pathway reform, and CPE renewal rules** across all 55 U.S. jurisdictions (50 states, District of Columbia, Guam, Northern Mariana Islands, Puerto Rico, and the U.S. Virgin Islands).
 
 Maintained as a public reference resource by [VoraPrep](https://voraprep.com/) to support university career centers, accounting and finance faculty, business librarians, journalists, HR teams, and exam candidates.
